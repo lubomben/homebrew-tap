@@ -1,6 +1,6 @@
 cask "next-ai-draw-io" do
-  version "0.5.1"
-  sha256 "050213bc49893d542bf077312aa2f987cb72a7d5a5290727aa62157947fb47de"
+  version "0.5.2"
+  sha256 "a17b14a9f789f7b08875a5e4007a74a814559acaf7f3c66d28df2896f4e5a3a6"
 
   url "https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v#{version}/Next-AI-Draw.io-#{version}-arm64.dmg"
   name "Next AI Draw.io"
@@ -14,6 +14,7 @@ cask "next-ai-draw-io" do
 
   auto_updates true
   depends_on arch: :arm64
+  depends_on macos: :ventura
 
   app "Next AI Draw.io.app"
 
