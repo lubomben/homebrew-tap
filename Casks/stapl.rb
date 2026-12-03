@@ -1,6 +1,6 @@
 cask "stapl" do
-  version "1.6.0"
-  sha256 "c78fe016b3e644b40758888850138b509df4c2a02d6d58116b1c090bcbad9bc6"
+  version "1.6.1"
+  sha256 "9fe2617886364a68a25f16a97260fa877dabdafa359981db5c43601f4ee6d5dd"
 
   url "https://api.twoplus11.com/api/v1/upgrade/stapl/Stapl-#{version}.zip"
   name "Stapl"
